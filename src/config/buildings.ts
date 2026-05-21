@@ -2,6 +2,7 @@
 const castle = new URL('@/assets/images/castle.jpg', import.meta.url).href
 const witchOffice = new URL('@/assets/images/witch_office.jpg', import.meta.url).href
 const farmland = new URL('@/assets/images/farmland.jpg', import.meta.url).href
+const townHall = new URL('@/assets/images/town_hall.jpg', import.meta.url).href
 
 // 建筑配置表
 export const buildings = {
@@ -11,7 +12,7 @@ export const buildings = {
     buttons: [],
   },
   witchOffice: {
-    name: '女巫小屋',
+    name: '女巫联盟',
     img: witchOffice,
     buttons: [
       {
@@ -21,6 +22,20 @@ export const buildings = {
       {
         name: '管理',
         to: '/witch',
+      },
+    ],
+  },
+  townHall: {
+    name: '市政厅',
+    img: townHall,
+    buttons: [
+      {
+        name: '颁布政策',
+        to: '/town_hall',
+      },
+      {
+        name: '统计簿',
+        to: '/town_stats',
       },
     ],
   },

@@ -32,6 +32,10 @@ import {
   Barrage,
   Progress,
   FloatingBubble,
+  DropdownMenu,
+  DropdownItem,
+  Switch,
+  Overlay,
 } from 'vant'
 // 2. 引入组件样式
 import 'vant/lib/index.css'
@@ -69,5 +73,9 @@ app.use(Divider)
 app.use(Barrage)
 app.use(Progress)
 app.use(FloatingBubble)
+app.use(DropdownMenu)
+app.use(DropdownItem)
+app.use(Switch)
+app.use(Overlay)
 
 app.mount('#app')

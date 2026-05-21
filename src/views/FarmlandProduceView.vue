@@ -1,7 +1,7 @@
 <template>
   <van-row align="center" style="background: #eeeeee; height: 120px">
     <van-col span="6" offset="2">
-      <van-image class="img-box" :src="farmland" />
+      <van-image :src="farmland" />
     </van-col>
     <van-col span="16">
       <van-row>

@@ -17,6 +17,8 @@ const props = defineProps<{
   position: relative;
   display: inline-block;
 
+  width: 100px;
+
   padding: 0;
   border: none;
   background: transparent;
@@ -25,8 +27,12 @@ const props = defineProps<{
 
 /* 内层（主体） */
 .btn-inner {
-  display: inline-block;
-  padding: 8px 30px;
+  width: 100%;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
   font-size: 14px;
   letter-spacing: 1px;

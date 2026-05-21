@@ -63,7 +63,12 @@
           @click="store.switchBuilding('witchOffice')"
         />
         <van-grid-item key="m3" :icon="witch" text="建筑" />
-        <van-grid-item key="m4" :icon="witch" text="市政厅" />
+        <van-grid-item
+          key="m4"
+          :icon="witch"
+          text="市政厅"
+          @click="store.switchBuilding('townHall')"
+        />
         <van-grid-item
           key="m5"
           :icon="witch"
@@ -71,10 +76,11 @@
           @click="store.switchBuilding('farmland')"
         />
         <van-grid-item key="m6" :icon="witch" text="冥想室" />
-        <van-grid-item key="m7" :icon="witch" text="暂无" />
-        <van-grid-item key="m8" :icon="witch" text="暂无" />
-        <van-grid-item key="m9" :icon="witch" text="暂无" />
-        <van-grid-item key="m10" :icon="witch" text="暂无" />
+        <van-grid-item key="m7" :icon="witch" text="军队编制" />
+        <van-grid-item key="m8" :icon="witch" text="治安所" />
+        <van-grid-item key="m9" :icon="witch" text="小型工厂" />
+        <van-grid-item key="m10" :icon="witch" text="交易所" />
+        <van-grid-item key="m11" :icon="witch" text="仓库" />
       </van-grid>
     </div>
 
