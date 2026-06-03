@@ -55,32 +55,13 @@
     <!-- 菜单 -->
     <div class="card shadow" style="margin-top: 12px">
       <van-grid :column-num="5" icon-size="40" clickable>
-        <van-grid-item key="m1" :icon="witch" text="城堡" @click="store.switchBuilding('castle')" />
         <van-grid-item
-          key="m2"
+          v-for="(item, i) in buildings"
+          :key="i"
           :icon="witch"
-          text="女巫联盟"
-          @click="store.switchBuilding('witchOffice')"
+          :text="item.name"
+          @click="store.switchBuilding(i)"
         />
-        <van-grid-item key="m3" :icon="witch" text="建筑" />
-        <van-grid-item
-          key="m4"
-          :icon="witch"
-          text="市政厅"
-          @click="store.switchBuilding('townHall')"
-        />
-        <van-grid-item
-          key="m5"
-          :icon="witch"
-          text="农田"
-          @click="store.switchBuilding('farmland')"
-        />
-        <van-grid-item key="m6" :icon="witch" text="冥想室" />
-        <van-grid-item key="m7" :icon="witch" text="军队编制" />
-        <van-grid-item key="m8" :icon="witch" text="治安所" />
-        <van-grid-item key="m9" :icon="witch" text="小型工厂" />
-        <van-grid-item key="m10" :icon="witch" text="交易所" />
-        <van-grid-item key="m11" :icon="witch" text="仓库" />
       </van-grid>
     </div>
 
@@ -129,6 +110,7 @@ import { useBuildingStore } from '@/stores/buildings'
 import { storeToRefs } from 'pinia'
 import type { BarrageInstance } from 'vant'
 import { ref } from 'vue'
+import { buildings } from '@/config/buildings'
 
 const coinGold = new URL('@/assets/images/coin_gold.png', import.meta.url).href
 const coinSiver = new URL('@/assets/images/coin_silver.png', import.meta.url).href

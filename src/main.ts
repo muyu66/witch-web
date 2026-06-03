@@ -36,6 +36,14 @@ import {
   DropdownItem,
   Switch,
   Overlay,
+  Dialog,
+  Popup,
+  Tab,
+  Tabs,
+  Checkbox,
+  CheckboxGroup,
+  Field,
+  Tag,
 } from 'vant'
 // 2. 引入组件样式
 import 'vant/lib/index.css'
@@ -77,5 +85,13 @@ app.use(DropdownMenu)
 app.use(DropdownItem)
 app.use(Switch)
 app.use(Overlay)
+app.use(Dialog)
+app.use(Popup)
+app.use(Tab)
+app.use(Tabs)
+app.use(Checkbox)
+app.use(CheckboxGroup)
+app.use(Field)
+app.use(Tag)
 
 app.mount('#app')

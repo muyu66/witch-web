@@ -1,18 +1,27 @@
 <template>
-  <div class="border">
-    <slot></slot>
-  </div>
+  <van-badge
+    :content="props.count || 0"
+    :offset="[-4, 2]"
+    :show-zero="props.count !== false"
+    color="#1989fa"
+  >
+    <div class="border">
+      <slot></slot>
+    </div>
+  </van-badge>
 </template>
 
 <script setup lang="ts">
 interface Props {
   width?: string
   height?: string
+  count?: number | false
 }
 
 const props = withDefaults(defineProps<Props>(), {
   width: '48',
   height: '48',
+  count: false,
 })
 </script>
 
@@ -21,7 +30,6 @@ const props = withDefaults(defineProps<Props>(), {
   width: v-bind('props.width + "px"');
   height: v-bind('props.height + "px"');
   border-radius: 8px;
-  margin-right: 10px;
   border: #d2e4f3 solid 2px;
   background: #f2f5f9;
 
