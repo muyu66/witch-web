@@ -74,7 +74,7 @@
 
     <!-- 保卫战 -->
     <div class="card" style="margin-top: 12px">
-      <FightCard title="保卫战" :list="fightDefData" @click="goView('fight')" />
+      <FightCard title="保卫战" :list="fightDefData" @click="goView('meeting')" />
     </div>
 
     <!-- 讨伐战 -->

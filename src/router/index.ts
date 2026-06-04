@@ -13,6 +13,7 @@ import GoodsManagerView from '@/views/GoodsManagerView.vue'
 import TradeView from '@/views/TradeView.vue'
 import TransportView from '@/views/TransportView.vue'
 import FactoryView from '@/views/FactoryView.vue'
+import MeetingView from '@/views/MeetingView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -86,6 +87,11 @@ const router = createRouter({
       path: '/factory',
       name: 'factory',
       component: FactoryView,
+    },
+    {
+      path: '/meeting',
+      name: 'meeting',
+      component: MeetingView,
     },
   ],
 })
